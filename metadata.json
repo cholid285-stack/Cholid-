@@ -1,0 +1,6 @@
+{
+  "name": "MidiCraft",
+  "description": "Professional MIDI player with custom SF2 SoundFont support, real-time piano roll visualizer, 16-channel mixer, 7-band EQ, reverb, chorus, and persistent folder library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

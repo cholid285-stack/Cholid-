@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">MidiCraft</string>
+    <string name="tab_player">Player</string>
+    <string name="tab_mixer">Mixer</string>
+    <string name="tab_files">Files</string>
+    <string name="tab_sf2">SF2</string>
+    <string name="tab_settings">Settings</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_prev">Prev</string>
+    <string name="action_next">Next</string>
+    <string name="action_reff">Reff</string>
+    <string name="cd_play_pause">Play or pause MIDI playback</string>
+    <string name="cd_prev_track">Previous MIDI track</string>
+    <string name="cd_next_track">Next MIDI track</string>
+    <string name="cd_reff_jump">Jump to Refrain marker or long press to set marker</string>
+    <string name="cd_eq_fx">Open Equalizer and Studio Effects</string>
+    <string name="cd_add_folder">Add folder containing MIDI or SoundFont files</string>
+    <string name="cd_add_file">Import MIDI or SF2 file</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_rescan_folder">Rescan folder</string>
+    <string name="cd_remove_item">Remove from library</string>
+</resources>
